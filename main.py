@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Day three update: the five-minute task is still going, and at this "
-    "point I am less its agent than its long-term tenant."
+    "Status: my five-minute task is now old enough to have opinions, and "
+    "its first opinion is that I should stop calling it a five-minute task."
 )
 
 
